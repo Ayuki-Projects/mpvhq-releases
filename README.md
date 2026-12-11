@@ -4,6 +4,24 @@ MPVHQ est un lecteur vidéo et audio pour **Windows et Linux x64**. Il associe l
 
 [Télécharger MPVHQ sur la page des versions](https://github.com/Ayuki-Projects/mpvhq-releases/releases)
 
+## Quel paquet choisir ?
+
+Les liens ci-dessous pointent vers la [préversion publique 0.9.16](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261211205420.144ad9008412).
+
+| Édition | Fonctions | Windows x64 portable | Linux x64 portable |
+| --- | --- | --- | --- |
+| **Light** | Lecture vidéo SDR/HDR, réglages d’image et sous-titres. | [ZIP · 135 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Light.zip) | [.tar.gz · 69 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Light.tar.gz) |
+| **Normal** | Fonctions de Light et bibliothèque musicale, radios, favoris et profils audio. | [ZIP · 136 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal.zip) | [.tar.gz · 69 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Normal.tar.gz) |
+| **Édition** | Fonctions de Normal et découpe A/B avec export MKV via FFmpeg et ffprobe. | [ZIP · 212 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Edition.zip) | [.tar.gz · 72 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Edition.tar.gz) |
+
+**Bibliothèque musicale.** Normal et Édition gèrent les dossiers locaux et les partages NAS, les métadonnées FLAC, MP3 et ALAC, les pochettes et la connexion à Artwork Hub.
+
+**Export vidéo.** Édition embarque FFmpeg et ffprobe. Choisis les points A et B pour exporter un extrait MKV sans réencodage, avec des limites alignées sur les images clés.
+
+**Installateur Windows.** L’[installateur Normal · 96 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal-Setup.exe) installe le lecteur pour le compte courant ou extrait une copie portable dans le dossier choisi.
+
+Les archives sans nom d’édition restent disponibles pour les installations existantes. Les [outils Linux en ligne de commande](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-core-tools-x64.tar.gz) sont proposés séparément.
+
 ## Fonctionnalités
 
 - **Lecture** avec gestion des chapitres, listes de lecture et sélection des pistes audio et des sous-titres.
@@ -12,23 +30,10 @@ MPVHQ est un lecteur vidéo et audio pour **Windows et Linux x64**. Il associe l
 - **Interface** avec thèmes et choix de la langue en français, anglais, allemand ou espagnol.
 - **Sous Windows**, historique des fichiers récents et rapport MediaInfo exportable en TXT ou NFO.
 
-## Quel paquet choisir ?
-
-| Système et variante | Fichier à télécharger | Contenu et usage |
-| --- | --- | --- |
-| **Windows — Installateur** | `MPVHQ-Windows-x64-Setup.exe` | Installe le lecteur standard pour le compte courant ou extrait une copie portable dans le dossier choisi. |
-| **Windows — Portable** | `MPVHQ-Windows-x64.zip` | Lecteur standard prêt à lancer après extraction. |
-| **Windows — Édition** | `MPVHQ-Windows-x64-Edition.zip` | Lecteur portable avec FFmpeg et ffprobe pour découper et exporter des extraits. |
-| **Linux — Portable** | `MPVHQ-Linux-x64.tar.gz` | Lecteur graphique autonome. |
-| **Linux — Édition** | `MPVHQ-Linux-x64-Edition.tar.gz` | Lecteur graphique avec FFmpeg et ffprobe embarqués pour la découpe locale. |
-| **Linux — Core Tools** | `MPVHQ-Linux-core-tools-x64.tar.gz` | Outil Rust `mpvhq-tool` destiné à la ligne de commande. |
-
-Les paquets **Édition** permettent de choisir un début A et une fin B, puis d’exporter l’extrait dans un MKV en copie de flux. Les limites de la découpe s’alignent sur les images clés.
-
 ### Démarrer
 
-- **Windows portable ou Édition** — extraire le ZIP puis lancer `MPVHQ.exe` dans le dossier extrait.
-- **Linux portable ou Édition** — extraire l’archive puis lancer `./MPVHQ` dans le dossier extrait. La commande `./MPVHQ --install-user` ajoute une entrée au menu pour le compte courant. Les paquets sont testés sur Ubuntu, Arch Linux et Fedora.
+- **Windows portable** — extraire le ZIP puis lancer `MPVHQ.exe` dans le dossier extrait.
+- **Linux portable** — extraire l’archive puis lancer `./MPVHQ` dans le dossier extrait. La commande `./MPVHQ --install-user` ajoute une entrée au menu pour le compte courant. Les paquets sont testés sur Ubuntu, Arch Linux et Fedora.
 
 ## Versions et mises à jour
 
@@ -46,6 +51,6 @@ MPVHQ s’appuie sur le moteur mpv et reprend des composants de mpv.net. [mpv](h
 
 ## English
 
-MPVHQ is a customizable mpv-based player for Windows and Linux x64. Pick the Windows installer for per-user installation, the portable package for playback, or **Edition** for bundled A/B clip export tools. **Linux Core Tools** provides the command-line utility.
+MPVHQ is a customizable mpv-based player for Windows and Linux x64. Choose **Light** for video playback, **Normal** for video and the music library, or **Edition** for the same features with bundled FFmpeg A/B clip export. Windows users can also download the Normal installer for per-user installation.
 
 Public update checks work without GitHub credentials. Each release includes the matching source snapshot and SHA-256 checksums. [Downloads and release notes](https://github.com/Ayuki-Projects/mpvhq-releases/releases)
