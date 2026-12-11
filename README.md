@@ -6,21 +6,38 @@ MPVHQ est un lecteur vidéo et audio pour **Windows et Linux x64**. Il associe l
 
 ## Quel paquet choisir ?
 
-Les liens ci-dessous pointent vers la [préversion publique 0.9.16](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261211205420.144ad9008412).
+| Édition | Fonctions |
+| --- | --- |
+| **Light** | Lecture vidéo SDR/HDR, réglages d’image et sous-titres. |
+| **Normal** | Light avec bibliothèque musicale locale et NAS, métadonnées FLAC/MP3/ALAC, pochettes, Artwork Hub, radios, favoris et profils audio. |
+| **Édition** | Normal avec découpe A/B et export MKV sans réencodage via FFmpeg et ffprobe embarqués. Les limites s’alignent sur les images clés. |
 
-| Édition | Fonctions | Windows x64 portable | Linux x64 portable |
-| --- | --- | --- | --- |
-| **Light** | Lecture vidéo SDR/HDR, réglages d’image et sous-titres. | [ZIP · 135 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Light.zip) | [.tar.gz · 69 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Light.tar.gz) |
-| **Normal** | Fonctions de Light et bibliothèque musicale, radios, favoris et profils audio. | [ZIP · 136 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal.zip) | [.tar.gz · 69 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Normal.tar.gz) |
-| **Édition** | Fonctions de Normal et découpe A/B avec export MKV via FFmpeg et ffprobe. | [ZIP · 212 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Edition.zip) | [.tar.gz · 72 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Edition.tar.gz) |
+## Télécharger MPVHQ 0.9.16
 
-**Bibliothèque musicale.** Normal et Édition gèrent les dossiers locaux et les partages NAS, les métadonnées FLAC, MP3 et ALAC, les pochettes et la connexion à Artwork Hub.
+### Installateur Windows x64
 
-**Export vidéo.** Édition embarque FFmpeg et ffprobe. Choisis les points A et B pour exporter un extrait MKV sans réencodage, avec des limites alignées sur les images clés.
+- [MPVHQ Windows x64 Normal Installateur (.exe)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal-Setup.exe) · 96 Mio
+- SHA‑256 de l’installateur `83032d94e6779150c071357f6f5ec3e8247a27017431a03178143ac1c8800134`
 
-**Installateur Windows.** L’[installateur Normal · 96 Mio](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal-Setup.exe) installe le lecteur pour le compte courant ou extrait une copie portable dans le dossier choisi.
+L’installateur permet une installation pour le compte courant ou une extraction portable dans le dossier choisi.
 
-Les archives sans nom d’édition restent disponibles pour les installations existantes. Les [outils Linux en ligne de commande](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-core-tools-x64.tar.gz) sont proposés séparément.
+### Portables Windows x64
+
+- [MPVHQ Windows x64 Light Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Light.zip) · 135 Mio
+- [MPVHQ Windows x64 Normal Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal.zip) · 136 Mio
+- [MPVHQ Windows x64 Édition Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Edition.zip) · 212 Mio
+
+[Sommes SHA‑256 de Windows](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/SHA256SUMS-Windows.txt)
+
+### Portables Linux x64
+
+- [MPVHQ Linux x64 Light Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Light.tar.gz) · 69 Mio
+- [MPVHQ Linux x64 Normal Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Normal.tar.gz) · 69 Mio
+- [MPVHQ Linux x64 Édition Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Edition.tar.gz) · 72 Mio
+
+[Sommes SHA‑256 de Linux](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/SHA256SUMS-Linux.txt)
+
+[Page de la préversion et fichiers complémentaires](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261211205420.144ad9008412)
 
 ## Fonctionnalités
 
