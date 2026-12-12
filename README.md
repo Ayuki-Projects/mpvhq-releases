@@ -16,28 +16,28 @@ MPVHQ est un lecteur vidéo et audio pour **Windows et Linux x64**. Il associe l
 
 ### Installateur Windows x64
 
-- [MPVHQ Windows x64 Normal Installateur (.exe)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal-Setup.exe) · 96 Mio
-- SHA‑256 de l’installateur `83032d94e6779150c071357f6f5ec3e8247a27017431a03178143ac1c8800134`
+- [MPVHQ Windows x64 Normal Installateur (.exe)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Normal-Setup.exe) · 96 Mio
+- SHA‑256 de l’installateur `772ea6ed3ee040157b97d91b53cfdedf89166ba404d3e5ad11231a218f40bbc0`
 
 L’installateur permet une installation pour le compte courant ou une extraction portable dans le dossier choisi.
 
 ### Portables Windows x64
 
-- [MPVHQ Windows x64 Light Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Light.zip) · 135 Mio
-- [MPVHQ Windows x64 Normal Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Normal.zip) · 136 Mio
-- [MPVHQ Windows x64 Édition Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Windows-x64-Edition.zip) · 212 Mio
+- [MPVHQ Windows x64 Light Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Light.zip) · 135 Mio
+- [MPVHQ Windows x64 Normal Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Normal.zip) · 136 Mio
+- [MPVHQ Windows x64 Édition Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Edition.zip) · 212 Mio
 
-[Sommes SHA‑256 de Windows](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/SHA256SUMS-Windows.txt)
+[Sommes SHA‑256 de Windows](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/SHA256SUMS-Windows.txt)
 
 ### Portables Linux x64
 
-- [MPVHQ Linux x64 Light Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Light.tar.gz) · 69 Mio
-- [MPVHQ Linux x64 Normal Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Normal.tar.gz) · 69 Mio
-- [MPVHQ Linux x64 Édition Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/MPVHQ-Linux-x64-Edition.tar.gz) · 72 Mio
+- [MPVHQ Linux x64 Light Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Linux-x64-Light.tar.gz) · 69 Mio
+- [MPVHQ Linux x64 Normal Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Linux-x64-Normal.tar.gz) · 69 Mio
+- [MPVHQ Linux x64 Édition Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Linux-x64-Edition.tar.gz) · 72 Mio
 
-[Sommes SHA‑256 de Linux](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261211205420.144ad9008412/SHA256SUMS-Linux.txt)
+[Sommes SHA‑256 de Linux](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/SHA256SUMS-Linux.txt)
 
-[Page de la préversion et fichiers complémentaires](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261211205420.144ad9008412)
+[Page de la préversion et fichiers complémentaires](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261212003054.3508c5c6421c)
 
 ## Fonctionnalités
 
