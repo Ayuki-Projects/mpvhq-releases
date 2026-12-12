@@ -14,30 +14,37 @@ MPVHQ est un lecteur vidéo et audio pour **Windows et Linux x64**. Il associe l
 
 ## Télécharger MPVHQ 0.9.16
 
+**Préversion du 12 décembre 2026 · 15af8c2904ce** — Choisis **Normal** ou **Édition** pour tester les radios personnelles et les tuiles musicales.
+
 ### Installateur Windows x64
 
-- [MPVHQ Windows x64 Normal Installateur (.exe)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Normal-Setup.exe) · 96 Mio
-- SHA‑256 de l’installateur `772ea6ed3ee040157b97d91b53cfdedf89166ba404d3e5ad11231a218f40bbc0`
+- [MPVHQ Windows x64 Normal Installateur (.exe)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Windows-x64-Normal-Setup.exe) · 96 Mio
+- SHA‑256 de l’installateur `5637298e44238f6483fa15814876113e3887a29f0927b1acb8360e066b01995a`
 
 L’installateur permet une installation pour le compte courant ou une extraction portable dans le dossier choisi.
 
 ### Portables Windows x64
 
-- [MPVHQ Windows x64 Light Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Light.zip) · 135 Mio
-- [MPVHQ Windows x64 Normal Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Normal.zip) · 136 Mio
-- [MPVHQ Windows x64 Édition Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Windows-x64-Edition.zip) · 212 Mio
+- [MPVHQ Windows x64 Light Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Windows-x64-Light.zip) · 135 Mio
+- [MPVHQ Windows x64 Normal Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Windows-x64-Normal.zip) · 136 Mio
+- [MPVHQ Windows x64 Édition Portable (.zip)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Windows-x64-Edition.zip) · 212 Mio
 
-[Sommes SHA‑256 de Windows](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/SHA256SUMS-Windows.txt)
+[Sommes SHA‑256 de Windows](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/SHA256SUMS-Windows.txt)
 
 ### Portables Linux x64
 
-- [MPVHQ Linux x64 Light Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Linux-x64-Light.tar.gz) · 69 Mio
-- [MPVHQ Linux x64 Normal Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Linux-x64-Normal.tar.gz) · 69 Mio
-- [MPVHQ Linux x64 Édition Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/MPVHQ-Linux-x64-Edition.tar.gz) · 72 Mio
+- [MPVHQ Linux x64 Light Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Linux-x64-Light.tar.gz) · 69 Mio
+- [MPVHQ Linux x64 Normal Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Linux-x64-Normal.tar.gz) · 69 Mio
+- [MPVHQ Linux x64 Édition Portable (.tar.gz)](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/MPVHQ-Linux-x64-Edition.tar.gz) · 72 Mio
 
-[Sommes SHA‑256 de Linux](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212003054.3508c5c6421c/SHA256SUMS-Linux.txt)
+[Sommes SHA‑256 de Linux](https://github.com/Ayuki-Projects/mpvhq-releases/releases/download/v0.9.16-preview.r20261212124528.15af8c2904ce/SHA256SUMS-Linux.txt)
 
-[Page de la préversion et fichiers complémentaires](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261212003054.3508c5c6421c)
+[Page de la préversion et fichiers complémentaires](https://github.com/Ayuki-Projects/mpvhq-releases/releases/tag/v0.9.16-preview.r20261212124528.15af8c2904ce)
+
+## Essayer les radios et les tuiles
+
+- **Musique → Radios Internet** — Ajoute une station avec son nom et son adresse de flux HTTP ou HTTPS, ou cherche-la dans Radio Browser. Retrouve-la dans **Mes radios** et range-la parmi tes favoris ou dans un dossier. Sous Linux, la recherche en ligne utilise `/usr/bin/curl`.
+- **Tuiles musicales** — Déplace les tuiles, choisis leurs couleurs puis enregistre ton agencement. **Échap** ferme le menu au premier plan. Le bouton **Fermer** masque le panneau sans interrompre la lecture.
 
 ## Fonctionnalités
 
